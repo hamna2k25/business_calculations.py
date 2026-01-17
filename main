@@ -1,0 +1,96 @@
+# ═══════════════════════════════════════════════════════════════
+# 🐍 BUSINESS PYTHON PROGRAMS
+# ═══════════════════════════════════════════════════════════════
+# Code created with AI assistance
+# Business problem design by Hamna Jamil
+# ═══════════════════════════════════════════════════════════════
+
+def calculate_discount(price, discount_percent):
+    """Calculate final price after applying discount"""
+    discount_amount = price * (discount_percent / 100)
+    final_price = price - discount_amount
+    savings = discount_amount
+    return final_price, savings
+
+def calculate_monthly_salary(hourly_rate, hours_per_week, weeks_per_month):
+    """Calculate monthly salary from hourly rate"""
+    monthly_salary = hourly_rate * hours_per_week * weeks_per_month
+    annual_estimate = monthly_salary * 12
+    return monthly_salary, annual_estimate
+
+def calculate_profit(revenue, total_costs):
+    """Calculate profit and profit margin"""
+    profit = revenue - total_costs
+    if revenue > 0:
+        profit_margin = (profit / revenue) * 100
+    else:
+        profit_margin = 0
+    return profit, profit_margin
+
+# ═══════════════════════════════════════════════════════════════
+# 📊 DEMONSTRATION OF ALL CALCULATORS
+# ═══════════════════════════════════════════════════════════════
+
+print("╔═══════════════════════════════════════════════════════╗")
+print("║     🐍 BUSINESS PYTHON PROGRAMS                      ║")
+print("╚═══════════════════════════════════════════════════════╝\n")
+
+# ═══════════════════════════════════════════════════════════════
+# 1️⃣ DISCOUNT CALCULATOR
+# ═══════════════════════════════════════════════════════════════
+
+print("┌─────────────────────────────────────────────────────┐")
+print("│  💰 1. DISCOUNT CALCULATOR                          │")
+print("├─────────────────────────────────────────────────────┤")
+
+original_price = 100
+discount = 20
+final_price, savings = calculate_discount(original_price, discount)
+
+print(f"│  Original Price:     ${original_price:.2f}                   │")
+print(f"│  Discount:           {discount}%                          │")
+print(f"│  Final Price:        ${final_price:.2f}                    │")
+print(f"│  You Save:           ${savings:.2f}                    │")
+print("└─────────────────────────────────────────────────────┘\n")
+
+# ═══════════════════════════════════════════════════════════════
+# 2️⃣ SALARY CALCULATOR
+# ═══════════════════════════════════════════════════════════════
+
+print("┌─────────────────────────────────────────────────────┐")
+print("│  💵 2. MONTHLY SALARY CALCULATOR                    │")
+print("├─────────────────────────────────────────────────────┤")
+
+hourly_rate = 25
+hours_per_week = 40
+weeks_per_month = 4
+monthly, annual = calculate_monthly_salary(hourly_rate, hours_per_week, weeks_per_month)
+
+print(f"│  Hourly Rate:        ${hourly_rate}/hour                   │")
+print(f"│  Hours per Week:     {hours_per_week} hours                    │")
+print(f"│  Weeks per Month:    {weeks_per_month} weeks                     │")
+print(f"│  Monthly Salary:     ${monthly:,.2f}                │")
+print(f"│  Annual Estimate:    ${annual:,.2f}               │")
+print("└─────────────────────────────────────────────────────┘\n")
+
+# ═══════════════════════════════════════════════════════════════
+# 3️⃣ PROFIT ANALYZER
+# ═══════════════════════════════════════════════════════════════
+
+print("┌─────────────────────────────────────────────────────┐")
+print("│  📈 3. PROFIT ANALYZER                              │")
+print("├─────────────────────────────────────────────────────┤")
+
+revenue = 50000
+costs = 30000
+profit, margin = calculate_profit(revenue, costs)
+
+print(f"│  Total Revenue:      ${revenue:,.2f}                │")
+print(f"│  Total Costs:        ${costs:,.2f}                │")
+print(f"│  Net Profit:         ${profit:,.2f}                │")
+print(f"│  Profit Margin:      {margin:.1f}%                       │")
+print("└─────────────────────────────────────────────────────┘\n")
+
+print("╔═══════════════════════════════════════════════════════╗")
+print("║  ✅ All Calculations Complete!                       ║")
+print("╚═══════════════════════════════════════════════════════╝")
